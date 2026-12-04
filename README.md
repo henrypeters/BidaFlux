@@ -8,6 +8,8 @@ BidaFlux is a cross-chain Dutch auction for everyday merchants. A merchant lists
 
 Built for the **Reactive Omni Buildathon** (Nov 5 to Dec 5, 2026), track **"Every Second Counts"**.
 
+**Live app:** [bida-flux.vercel.app](https://bida-flux.vercel.app) (testnets only: Base Sepolia, Unichain Sepolia, Reactive Lasna). Test bUSD is on the Faucet page.
+
 ---
 
 ## Table of contents
